@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Smart Work — Work smart and easy</title>
+<meta name="description" content="Smart Work — Work smart and easy, everything on one click. All-in-one business software selection, integration and training." />
+<style>
+  :root{
+    --bg:#ffffff;
+    --fg:#0a0a0a;
+    --muted:#555;
+    --accent:#0077CC;
+    --card:#fbfdff;
+    --radius:12px;
+    --max-width:1100px;
+    font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    background:linear-gradient(180deg,#ffffff 0%, #f7fbff 100%);
+    color:var(--fg);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    line-height:1.45;
+    padding:28px;
+    display:flex;
+    align-items:flex-start;
+    justify-content:center;
+  }
+  .wrap{
+    width:100%;
+    max-width:var(--max-width);
+  }
+
+  header{
+    display:flex;
+    gap:18px;
+    align-items:center;
+    margin-bottom:28px;
+  }
+  .avatar{
+    width:96px;
+    height:96px;
+    flex:0 0 96px;
+    border-radius:18px;
+    background:linear-gradient(135deg,var(--accent),#005ea6);
+    display:grid;
+    place-items:center;
+    color:#fff;
+    font-weight:700;
+    font-size:28px;
+    box-shadow:0 8px 20px rgba(2,50,95,0.08), inset 0 -6px 18px rgba(0,0,0,0.06);
+  }
+  .title{
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+  }
+  h1{margin:0;font-size:22px;letter-spacing:-0.3px}
+  .tag{color:var(--muted);font-size:14px}
+
+  main{
+    display:grid;
+    grid-template-columns:1fr 360px;
+    gap:24px;
+    align-items:start;
+  }
+
+  .card{
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:20px;
+    box-shadow:0 6px 26px rgba(12,30,60,0.06);
+    border:1px solid rgba(2,34,70,0.03);
+  }
+
+  .lead{
+    font-size:15px;
+    color:var(--muted);
+    margin-top:10px;
+  }
+
+  .services{
+    display:grid;
+    gap:12px;
+    margin-top:16px;
+  }
+  .service{
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+  }
+  .service .icon{
+    width:44px;height:44px;border-radius:10px;
+    background:linear-gradient(180deg,var(--accent),#005ea6);
+    display:grid;place-items:center;color:#fff;font-weight:700;
+    flex:0 0 44px;
+  }
+  .service h3{margin:0;font-size:15px}
+  .service p{margin:4px 0 0;color:var(--muted);font-size:14px}
+
+  .cta{
+    margin-top:18px;
+    display:flex;
+    gap:12px;
+    align-items:center;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:10px 14px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+    cursor:pointer;
+    border:0;
+  }
+  .btn-primary{
+    background:var(--accent);
+    color:white;
+  }
+  .btn-ghost{
+    background:transparent;
+    color:var(--accent);
+    border:1px solid rgba(0,119,204,0.12);
+    padding:9px 12px;
+  }
+
+  /* Sidebar */
+  .sidebar h3{margin:0 0 8px 0}
+  .contact-list{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+  .contact-item{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px}
+  .contact-item a{color:var(--accent);text-decoration:none;font-weight:600}
+
+  footer{
+    margin-top:22px;
+    color:var(--muted);
+    font-size:13px;
+    text-align:center;
+    padding:12px 0;
+  }
+
+  /* responsive */
+  @media (max-width:880px){
+    main{grid-template-columns:1fr; padding-bottom:30px}
+    .avatar{width:76px;height:76px;flex:0 0 76px;font-size:22px}
+  }
+
+  /* small helper */
+  .muted{color:var(--muted)}
+  .pill{display:inline-block;padding:6px 8px;border-radius:999px;background:rgba(0,0,0,0.04);font-size:12px}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar" aria-hidden="true">
+        <!-- initials placeholder: SW -->
+        SW
+      </div>
+      <div class="title">
+        <h1>Smart Work</h1>
+        <div class="tag">Work smart and easy, everything on one click.</div>
+        <div class="lead">We help businesses stop juggling multiple programs by finding, integrating and training the right all-in-one solution for your unique needs.</div>
+      </div>
+    </header>
+
+    <main>
+      <!-- left column -->
+      <section>
+        <div class="card">
+          <h2 style="margin-top:0">What we do</h2>
+          <p class="muted" style="margin-bottom:10px">
+            Simplify how businesses run by choosing the right single system, integrating it into daily operations, and teaching teams how to use it effectively.
+          </p>
+
+          <div class="services" role="list">
+            <div class="service" role="listitem">
+              <div class="icon">1</div>
+              <div>
+                <h3>Consolidate tools</h3>
+                <p>Get rid of having 5 programs (like QuickBooks, Excel) to run your business — have everything in one place.</p>
+              </div>
+            </div>
+
+            <div class="service" role="listitem">
+              <div class="icon">2</div>
+              <div>
+                <h3>Tailored selection</h3>
+                <p>We will fit the right program for your unique business — nothing one-size-fits-all.</p>
+              </div>
+            </div>
+
+            <div class="service" role="listitem">
+              <div class="icon">3</div>
+              <div>
+                <h3>Integration & training</h3>
+                <p>We will integrate and teach you the new program — so your team actually uses it and sees results fast.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta">
+            <a class="btn btn-primary" href="#contact" onclick="document.querySelector('#contact input, #contact textarea').focus();return false;">
+              Book a consult
+            </a>
+            <a class="btn btn-ghost" href="#services" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'});return false;">
+              Learn more
+            </a>
+          </div>
+        </div>
+
+        <div id="services" class="card" style="margin-top:16px">
+          <h2 style="margin-top:0">Why clients switch</h2>
+          <ul style="margin:12px 0 0 18px;color:var(--muted)">
+            <li>Less time managing tools — more time serving customers</li>
+            <li>Lower monthly cost vs. multiple subscriptions</li>
+            <li>Improved accuracy & faster reporting</li>
+            <li>Smoother onboarding for new hires</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2 style="margin-top:0">How it works</h2>
+          <ol style="margin:12px 0 0 18px;color:var(--muted)">
+            <li>Discovery call — understand current systems & goals</li>
+            <li>Recommend best-fit platform and plan</li>
+            <li>Integrate data, set up workflows & train your team</li>
+            <li>Handoff + optional ongoing support</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- right column / sidebar -->
+      <aside class="sidebar">
+        <div class="card">
+          <h3>Get in touch</h3>
+          <p class="muted" style="margin-top:6px">I'd love to hear about your business and pain points. Replace contact details in the HTML with your real ones.</p>
+
+          <div id="contact" style="margin-top:12px">
+            <!-- Note: This form will open your mail client. Change the mailto address below. -->
+            <form onsubmit="handleContact(event)" style="display:flex;flex-direction:column;gap:8px">
+              <input name="name" placeholder="Your name" required style="padding:10px;border-radius:8px;border:1px solid #e6eef9" />
+              <input name="email" type="email" placeholder="you@example.com" required style="padding:10px;border-radius:8px;border:1px solid #e6eef9" />
+              <textarea name="message" placeholder="Tell me a bit about your business..." rows="4" style="padding:10px;border-radius:8px;border:1px solid #e6eef9"></textarea>
+              <div style="display:flex;gap:8px">
+                <button class="btn btn-primary" type="submit">Send inquiry</button>
+                <button class="btn btn-ghost" type="button" onclick="demoEmail()">Use demo email</button>
+              </div>
+            </form>
+            <small class="muted" style="display:block;margin-top:8px">This opens your mail client using a mailto: link. Replace the demo email inside the HTML file with your real email to receive messages.</small>
+          </div>
+
+          <div style="margin-top:14px">
+            <h4 style="margin:0 0 8px 0">Quick contact (replace)</h4>
+            <div class="contact-list">
+              <div class="contact-item">📧 <a href="mailto:hello@example.com">hello@example.com</a></div>
+              <div class="contact-item">🔗 <a href="#" onclick="alert('Replace with your LinkedIn URL in the HTML')">LinkedIn / replace</a></div>
+              <div class="contact-item">🐙 <a href="#" onclick="alert('Replace with your GitHub URL in the HTML')">GitHub / replace</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3>Pricing snapshot</h3>
+          <p class="muted" style="margin-top:6px">Flexible — from a short discovery + recommendation engagement to full implementation and team training. Ask for a tailored quote.</p>
+          <div style="margin-top:12px;">
+            <div class="pill">Discovery call — free (30 min)</div>
+            <div style="height:8px"></div>
+            <div class="pill">Full integration & training — custom pricing</div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Smart Work · Built to simplify your business systems — replace copy and contact details in this file.
+    </footer>
+  </div>
+
+<script>
+  // small helper JS (all inline so single file)
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function handleContact(e){
+    e.preventDefault();
+    const form = e.target;
+    const name = encodeURIComponent(form.name.value.trim());
+    const email = encodeURIComponent(form.email.value.trim());
+    const message = encodeURIComponent(form.message.value.trim());
+    // NOTE: replace hello@example.com with your real email address in the HTML below
+    const to = 'hello@example.com';
+    const subject = encodeURIComponent('Website inquiry from ' + (form.name.value || 'website visitor'));
+    const body = encodeURIComponent('Name: ' + form.name.value + '\\nEmail: ' + form.email.value + '\\n\\nMessage:\\n' + form.message.value);
+    window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+  }
+
+  function demoEmail(){
+    // prefills example values for demo purposes
+    const f = document.querySelector('#contact form');
+    f.name.value = 'Jane Doe';
+    f.email.value = 'jane@example.com';
+    f.message.value = 'Hi — I\'d like to talk about consolidating our tools into a single system.';
+    f.name.focus();
+  }
+</script>
+</body>
+</html>
